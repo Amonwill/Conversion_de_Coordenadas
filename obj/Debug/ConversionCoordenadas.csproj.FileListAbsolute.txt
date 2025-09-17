@@ -1,0 +1,8 @@
+E:\William\Universidad\semestre 2\Calculo vectorial\ConversionCoordenadas\bin\Debug\ConversionCoordenadas.exe.config
+E:\William\Universidad\semestre 2\Calculo vectorial\ConversionCoordenadas\bin\Debug\ConversionCoordenadas.exe
+E:\William\Universidad\semestre 2\Calculo vectorial\ConversionCoordenadas\bin\Debug\ConversionCoordenadas.pdb
+E:\William\Universidad\semestre 2\Calculo vectorial\ConversionCoordenadas\obj\Debug\ConversionCoordenadas.csproj.AssemblyReference.cache
+E:\William\Universidad\semestre 2\Calculo vectorial\ConversionCoordenadas\obj\Debug\ConversionCoordenadas.csproj.CoreCompileInputs.cache
+E:\William\Universidad\semestre 2\Calculo vectorial\ConversionCoordenadas\obj\Debug\ConversionCoordenadas.exe
+E:\William\Universidad\semestre 2\Calculo vectorial\ConversionCoordenadas\obj\Debug\ConversionCoordenadas.pdb
+E:\William\Universidad\semestre 2\Calculo vectorial\ConversionCoordenadas\obj\Debug\ConversionCoordenadas.exe.config
